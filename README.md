@@ -79,6 +79,9 @@ Xinyun Chen, Renat Aksitov, Uri Alon, Jie Ren, Kefan Xiao, Pengcheng Yin, Sushan
 [2401] [Escape Sky-high Cost: Early-stopping Self-Consistency for Multi-step Reasoning](https://arxiv.org/abs/2401.10480)  
 Yiwei Li, Peiwen Yuan, Shaoxiong Feng, Boyuan Pan, Xinglin Wang, Bin Sun, Heda Wang, Kan Li
 
+[2402] [More Agents Is All You Need](https://arxiv.org/abs/2402.05120)  
+Junyou Li, Qin Zhang, Yangbin Yu, Qiang Fu, Deheng Ye
+
 [2402] [Soft Self-Consistency Improves Language Model Agents](https://arxiv.org/pdf/2402.13212) [Code 💻](https://github.com/HanNight/soft_self_consistency)  
 Han Wang, Archiki Prasad, Elias Stengel-Eskin, Mohit Bansal
 
